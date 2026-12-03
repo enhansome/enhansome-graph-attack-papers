@@ -21,7 +21,7 @@
                 "open_issues": 54,
                 "owner": "DSE-MSU",
                 "repo": "DeepRobust",
-                "stars": 1082,
+                "stars": 1081,
                 "topics": [
                   "adversarial-attacks",
                   "adversarial-examples",
@@ -52,7 +52,7 @@
                 "open_issues": 54,
                 "owner": "DSE-MSU",
                 "repo": "DeepRobust",
-                "stars": 1082,
+                "stars": 1081,
                 "topics": [
                   "adversarial-attacks",
                   "adversarial-examples",
@@ -247,7 +247,7 @@
                 "open_issues": 54,
                 "owner": "DSE-MSU",
                 "repo": "DeepRobust",
-                "stars": 1082,
+                "stars": 1081,
                 "topics": [
                   "adversarial-attacks",
                   "adversarial-examples",
@@ -428,7 +428,7 @@
             "open_issues": 54,
             "owner": "DSE-MSU",
             "repo": "DeepRobust",
-            "stars": 1082,
+            "stars": 1081,
             "topics": [
               "adversarial-attacks",
               "adversarial-examples",
@@ -459,7 +459,7 @@
             "open_issues": 54,
             "owner": "DSE-MSU",
             "repo": "DeepRobust",
-            "stars": 1082,
+            "stars": 1081,
             "topics": [
               "adversarial-attacks",
               "adversarial-examples",
@@ -908,7 +908,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:47:04.154Z",
+    "last_updated": "2026-12-03T00:55:42.412Z",
     "original_repository_info": {
       "archived": false,
       "description": "Adversarial attacks and defenses on Graph Neural Networks.",
